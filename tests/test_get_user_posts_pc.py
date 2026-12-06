@@ -7,8 +7,8 @@ from aiotieba import ContentType
 @pytest.mark.flaky(reruns=2, reruns_delay=5.0)
 @pytest.mark.asyncio
 async def test_get_user_posts_pc(client: tb.Client):
-    user_id = 4954297652
-    uposts = await client.get_user_posts_pc(user_id)
+    portrait = "tb.1.8277e641.gUE2cTq4A4z5fi2EHn5k3Q"
+    uposts = await client.get_user_posts_pc(portrait)
 
     ##### PcUserPost #####
     upost = uposts[0]
