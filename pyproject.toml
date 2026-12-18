@@ -52,7 +52,7 @@ docs = [
 ]
 
 [build-system]
-requires = ["scikit-build-core>=1.1,<1.2"]
+requires = ["scikit-build-core>=1.1,<1.3"]
 build-backend = "scikit_build_core.build"
 
 [tool.scikit-build]
